@@ -1,7 +1,5 @@
-# Lord of the Dungeon — showcase site
+# batyass.github.io
 
-Generated build of the showcase site, published with GitHub Pages:
+The Lord of the Dungeon showcase moved to its project site:
 
-<https://batyass.github.io/>
-
-Source lives in the game project (`bun run site:host` rebuilds this directory).
+<https://batyass.github.io/lord-of-the-dungeon-site/>
